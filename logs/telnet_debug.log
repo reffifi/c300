@@ -1,0 +1,267 @@
+CMD: zte
+RESP:
+ÿûÿýÿýÿý ÿû*************************************************************************
+Welcome to ZXAN product C300 of ZTE Corporation
+*************************************************************************
+
+Last login time is 01.01.2001-01:40:22-UTC, 0 authentication failures happened s
+ince that time.
+Username:
+Password:
+-----------------
+CMD: zte
+RESP:
+
+% The password is not strong, please change the password.
+
+OLT-BOMBOM#
+-----------------
+CMD: enable
+RESP:
+
+OLT-BOMBOM#
+-----------------
+CMD: terminal length 0
+RESP:
+
+OLT-BOMBOM#
+-----------------
+CMD: show gpon onu uncfg
+RESP:
+
+OnuIndex                 Sn                  State
+---------------------------------------------------------------------
+gpon-onu_1/2/1:1         RTEGC708F744        unknown
+OLT-BOMBOM#
+-----------------
+CMD: zte
+RESP:
+ÿûÿýÿýÿý ÿû*************************************************************************
+Welcome to ZXAN product C300 of ZTE Corporation
+*************************************************************************
+
+Last login time is 01.01.2001-01:41:45-UTC, 0 authentication failures happened s
+ince that time.
+Username:
+Password:
+-----------------
+CMD: zte
+RESP:
+
+% The password is not strong, please change the password.
+
+OLT-BOMBOM#
+-----------------
+CMD: enable
+RESP:
+
+OLT-BOMBOM#
+-----------------
+CMD: terminal length 0
+RESP:
+
+OLT-BOMBOM#
+-----------------
+CMD: show gpon onu uncfg
+RESP:
+
+OnuIndex                 Sn                  State
+---------------------------------------------------------------------
+gpon-onu_1/2/1:1         RTEGC708F744        unknown
+OLT-BOMBOM#
+-----------------
+CMD: zte
+RESP:
+ÿûÿýÿýÿý ÿû*************************************************************************
+Welcome to ZXAN product C300 of ZTE Corporation
+*************************************************************************
+
+Last login time is 01.01.2001-01:42:24-UTC, 0 authentication failures happened s
+ince that time.
+Username:
+Password:
+-----------------
+CMD: zte
+RESP:
+
+% The password is not strong, please change the password.
+
+OLT-BOMBOM#
+-----------------
+CMD: enable
+RESP:
+
+OLT-BOMBOM#
+-----------------
+CMD: terminal length 0
+RESP:
+
+OLT-BOMBOM#
+-----------------
+CMD: show gpon onu uncfg
+RESP:
+
+OnuIndex                 Sn                  State
+---------------------------------------------------------------------
+gpon-onu_1/2/1:1         RTEGC708F744        unknown
+OLT-BOMBOM#
+-----------------
+CMD: zte
+RESP:
+ÿûÿýÿýÿý ÿû*************************************************************************
+Welcome to ZXAN product C300 of ZTE Corporation
+*************************************************************************
+
+Last login time is 01.01.2001-01:43:49-UTC, 0 authentication failures happened s
+ince that time.
+Username:
+Password:
+-----------------
+CMD: zte
+RESP:
+
+% The password is not strong, please change the password.
+
+OLT-BOMBOM#
+-----------------
+CMD: enable
+RESP:
+
+OLT-BOMBOM#
+-----------------
+CMD: terminal length 0
+RESP:
+
+OLT-BOMBOM#
+-----------------
+CMD: show gpon onu uncfg
+RESP:
+
+OnuIndex                 Sn                  State
+---------------------------------------------------------------------
+gpon-onu_1/2/1:1         RTEGC708F744        unknown
+OLT-BOMBOM#
+-----------------
+CMD: zte
+RESP:
+ÿûÿýÿýÿý ÿû*************************************************************************
+Welcome to ZXAN product C300 of ZTE Corporation
+*************************************************************************
+
+Last login time is 01.01.2001-01:43:57-UTC, 0 authentication failures happened s
+ince that time.
+Username:
+Password:
+-----------------
+CMD: zte
+RESP:
+
+% The password is not strong, please change the password.
+
+OLT-BOMBOM#
+-----------------
+CMD: enable
+RESP:
+
+OLT-BOMBOM#
+-----------------
+CMD: terminal length 0
+RESP:
+
+OLT-BOMBOM#
+-----------------
+CMD: show gpon onu uncfg
+RESP:
+
+OnuIndex                 Sn                  State
+---------------------------------------------------------------------
+gpon-onu_1/2/1:1         RTEGC708F744        unknown
+OLT-BOMBOM#
+-----------------
+CMD: zte
+RESP:
+ÿûÿýÿýÿý ÿû*************************************************************************
+Welcome to ZXAN product C300 of ZTE Corporation
+*************************************************************************
+
+Last login time is 01.01.2001-01:46:14-UTC, 0 authentication failures happened s
+ince that time.
+Username:
+Password:
+-----------------
+CMD: zte
+RESP:
+
+% The password is not strong, please change the password.
+
+OLT-BOMBOM#
+-----------------
+CMD: enable
+RESP:
+
+OLT-BOMBOM#
+-----------------
+CMD: terminal length 0
+RESP:
+
+OLT-BOMBOM#
+-----------------
+CMD: show gpon onu uncfg
+RESP:
+
+OnuIndex                 Sn                  State
+---------------------------------------------------------------------
+gpon-onu_1/2/1:1         RTEGC708F744        unknown
+OLT-BOMBOM#
+-----------------
+CMD: show gpon onu uncfg all
+RESP:
+
+                               ^
+%Error 20202: Invalid input detected at '^' marker.Invalid parameter
+OLT-BOMBOM#
+-----------------
+CMD: show pon onu uncfg
+RESP:
+
+OltIndex            Model                SN                 PW         
+-------------------------------------------------------------------------
+gpon-olt_1/2/1      F663NV3a             RTEGC708F744       GC708F744  
+OLT-BOMBOM#
+-----------------
+CMD: zte
+RESP:
+ÿûÿýÿýÿý ÿû*************************************************************************
+Welcome to ZXAN product C300 of ZTE Corporation
+*************************************************************************
+
+Last login time is 01.01.2001-01:54:08-UTC, 0 authentication failures happened s
+ince that time.
+Username:
+Password:
+-----------------
+CMD: zte
+RESP:
+
+% The password is not strong, please change the password.
+
+OLT-BOMBOM#
+-----------------
+CMD: enable
+RESP:
+
+OLT-BOMBOM#
+-----------------
+CMD: terminal length 0
+RESP:
+
+OLT-BOMBOM#
+-----------------
+CMD: show gpon onu uncfg
+RESP:
+
+OnuIndex                 Sn                  State
+---------------------------------------------------------------------
+gpon-onu_1/2/1:1         RTEGC708F744        unknown
+OLT-BOMBOM#
+-----------------
